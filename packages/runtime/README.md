@@ -385,12 +385,12 @@ h("input", {
 
 ## 📖 Examples
 
-Check out the [GitHub repository](https://github.com/SherlockHolmes07/betal-fe) for complete examples including:
+Check out the [GitHub repository](https://github.com/rick-prime-c137/betal-fe) for complete examples including:
 - Todo app
 
 ## 🤝 Contributing
 
-Contributions are welcome! Visit the [GitHub repository](https://github.com/SherlockHolmes07/betal-fe) for contribution guidelines.
+Contributions are welcome! Visit the [GitHub repository](https://github.com/rick-prime-c137/betal-fe) for contribution guidelines.
 
 ## 📄 License
 
@@ -398,6 +398,6 @@ MIT - Feel free to fork, modify, and build upon this project!
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/SherlockHolmes07/betal-fe)
+- [GitHub Repository](https://github.com/rick-prime-c137/betal-fe)
 - [npm Package](https://www.npmjs.com/package/betal-fe)
-- [Report Issues](https://github.com/SherlockHolmes07/betal-fe/issues)
+- [Report Issues](https://github.com/rick-prime-c137/betal-fe/issues)
